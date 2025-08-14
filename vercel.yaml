@@ -1,0 +1,15 @@
+# vercel.yaml
+version: 2
+builds:
+  - src: package.json
+    use: "@vercel/node"
+
+routes:
+  - src: /(.*)
+    dest: /index.js
+
+github:
+  enabled: true
+  repo: dacasfilipe/EventoManager
+  branch: main
+  autoJob: true
